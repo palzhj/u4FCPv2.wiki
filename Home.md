@@ -41,7 +41,7 @@ each feature is provided in Component Descriptions in following sections.
 
 <img src="https://github.com/palzhj/u4FCP/blob/main/readme/figures/GT_Quads.PNG" width="700px">
 
-Note: Other than RTM[19:16](GTY 131), every GT Quad else is in reverse order for PCIe connection (For instance, [3:0]=>[0:3]).
+IMPORTANT: Other than RTM[19:16](GTY 131), every GT Quad else is in reverse order for PCIe connection (For instance, [3:0]=>[0:3]).
 
 * Expansion Connectors
 1. FMC-HPC (Partial Population) connector x2(8 GTH/GTY Transceiver, 50 single-ended or 25 differential (17 LA & 8 HB) user defined signals), Vadj can be programmed to support 0.9V~1.8V.
@@ -112,6 +112,26 @@ and GUI
 #### Operating Voltage
 
 +12 VDC
+
+# Board Setup and Configuration
+
+## Board Component Location
+
+Figure below shows the board component locations. Each numbered component 
+shown in the figure is keyed to Table x-x. Table x-x identifies the components, references 
+the respective schematic page numbers, and links to a detailed functional description of the components and board features in the next section.
+
+<img src="https://github.com/palzhj/u4FCP/blob/main/readme/figures/photo.png" width="700px">
+
+IMPORTANT: Figure is for visual reference only and might not reflect the current revision of the board.
+
+CAUTION! The u4FCP and uRTM board can be damaged by electrostatic discharge (ESD). Follow standard ESD prevention measures when handling the board.
+
+Table
+
+# Board Component Descriptions
+
+## Component Descriptions
 
 # Clocking
 
