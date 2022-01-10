@@ -129,6 +129,10 @@ CAUTION! The u4FCP and uRTM board can be damaged by electrostatic discharge (ESD
 
 Table
 
+## Installing the u4FCP and uRTM Board in a MicroTCA crate
+
+## Using the u4FCP and uRTM Board on desktop
+
 # Board Component Descriptions
 
 ## Component Descriptions
