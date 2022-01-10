@@ -41,7 +41,7 @@ each feature is provided in Component Descriptions in following sections.
 
 <img src="https://github.com/palzhj/u4FCP/blob/main/readme/figures/GT_Quads.PNG" width="700px">
 
-Note: Other than RTM[19:16](GTY 131), every GT Quad else is in reverse order ([3:0]=>[0:3]).
+Note: Other than RTM[19:16](GTY 131), every GT Quad else is in reverse order (For instance, [3:0]=>[0:3]).
 
 * Expansion Connectors
 1. FMC-HPC (Partial Population) connector x2(8 GTH/GTY Transceiver, 50 single-ended or 25 differential (17 LA & 8 HB) user defined signals), Vadj can be programmed to support 0.9V~1.8V.
