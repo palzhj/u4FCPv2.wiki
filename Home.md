@@ -73,7 +73,7 @@ Storage: -25°C to +60°C
 
 10% to 90% non-condensing
 
-###Operating Voltage
+### Operating Voltage
 
 +12 VDC
 
