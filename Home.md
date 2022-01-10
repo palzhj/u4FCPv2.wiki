@@ -17,6 +17,7 @@ A block diagram of the u4FCP and uRTM is shown below.
 The u4FCP and uRTM features are listed in this section. Detailed information for 
 each feature is provided in Component Descriptions in following sections.
 
+### u4FCP
 * Kintex UltraScale+ XCKU11P FPGA
 * Memory
 1. Two up to 16G-Byte DDR4 SODIMM with 72-bit wide data bus
