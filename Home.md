@@ -33,10 +33,10 @@ each feature is provided in Component Descriptions in following sections.
 5. Si5345 programmable clock multiplier jitter attenuator
 6. Si5332 programmable clock generator
 * 52 GTY/GTH transceivers (5 GTY Quads and 8 GTH Quads)
-![GT Quads](https://github.com/palzhj/u4FCP/blob/main/readme/figures/GT_Quads.PNG)
 1. FMC HPC connector (8 GTY/GTH transceivers) x2
 2. AMC ports (16 GTH transceivers)
 3. RTM ports (20 GTY/GTH transceivers)
+![GT Quads](https://github.com/palzhj/u4FCP/blob/main/readme/figures/GT_Quads.PNG)
 * Expansion Connectors
 1. FMC-HPC (Partial Population) connector x2(8 GTH/GTY Transceiver, 50 single-ended or 25 differential (17 LA & 8 HB) user defined signals), Vadj can be programmed to support 0.9V~1.8V.
 2. Control & I/O
