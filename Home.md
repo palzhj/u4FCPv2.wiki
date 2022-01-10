@@ -61,16 +61,16 @@ and GUI
 
 ### Environmental
 
-Temperature
+#### Temperature
 
 * Operating: 0°C to +45°C
 * Storage: -25°C to +60°C
 
-### Humidity
+#### Humidity
 
 10% to 90% non-condensing
 
-### Operating Voltage
+#### Operating Voltage
 
 +12 VDC
 
