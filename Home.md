@@ -1,21 +1,21 @@
 # u4FCP - MicroTCA.4 fast control and proccess board
 
-# Overview
+# Introduction
+
+## Overview
 
 To provide the generic clock, trigger and control function and fulfill the data transmission performance requirement in high energy physics (HEP) experiments, an u4FCP and uRTM were developed based on the Advanced Mezzanine Card (AMC) and the Micro Rear Transition Module (RTM) speciﬁcation. Built around the Xilinx Kintex UltraScale Plus FPGA, the u4FCP provides users with a platform with data memory, reference clock and trigger connections that are required in general experiments. In addition, u4FCP and uRTM have access to four on-board  VITA-57.1 FPGA Mezzanine Card (FMC) sockets with a large array of conﬁgurable I/O and high-speed links up to 28 Gbps.
 
-# Block Diagram
+## Block Diagram
 
 A block diagram of the u4FCP and uRTM is shown below.
 
 <img src="https://github.com/palzhj/u4FCP/blob/main/readme/figures/block_diagram.PNG" width="800px">
 
-# Board Features
+## Board Features
 
 The u4FCP and uRTM features are listed in this section. Detailed information for 
 each feature is provided in Component Descriptions in following sections.
-
-## u4FCP
 
 * Kintex UltraScale+ XCKU11P FPGA
 * Memory
@@ -51,11 +51,30 @@ each feature is provided in Component Descriptions in following sections.
 and GUI
 * Single 10-bit 0.2 MSPS ADC system monitor (SYSMON) analog-to-digital front end
 
+## Board Specifications
+
+### Dimensions
+
+Height: 6.927 inch (17.59 cm)
+Thickness (±5%): 0.061 inch (0.1549 cm)
+Length: 9.5 inch (24.13 cm)
+
+### Environmental
+Temperature
+Operating: 0°C to +45°C
+Storage: -25°C to +60°C
+
+### Humidity
+10% to 90% non-condensing
+
+###Operating Voltage
++12 VDC
+
 # Clocking
 
 Based on cross-point switches and programmable clock multipliers, the clock distribution circuit offers a large selection of input clock sources (e.g. the LEMO connectors in the front/rear panel, the AMC clocks, the FMC clocks, or onboard oscillators). This makes the uFC give users the possibility of implementing various high speed serial data protocols for custom applications.
 
 # Power
 
-In bench-top prototyping, a 12V adapter is used as input power, and a switch helps to bypass the AMC initialization in MMC and 3.3V Management Power. Voltage and Current measurement and management capability
+In bench-top prototyping, a 12V adapter is used as input power, and a switch helps to bypass the AMC initialization in MMC and 3.3V Management Power. 
 
