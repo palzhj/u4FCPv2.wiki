@@ -55,19 +55,16 @@ and GUI
 
 ### Dimensions
 
-Height: 180.6 mm
-
-Length: 148.5 mm
-
-Thickness 1.6 mm ±5%
+* Height: 180.6 mm
+* Length: 148.5 mm
+* Thickness 1.6 mm ±5%
 
 ### Environmental
 
 Temperature
 
-Operating: 0°C to +45°C
-
-Storage: -25°C to +60°C
+* Operating: 0°C to +45°C
+* Storage: -25°C to +60°C
 
 ### Humidity
 
