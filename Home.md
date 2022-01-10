@@ -55,19 +55,26 @@ and GUI
 
 ### Dimensions
 
-Height: 6.927 inch (17.59 cm)
-Thickness (±5%): 0.061 inch (0.1549 cm)
-Length: 9.5 inch (24.13 cm)
+Height: 180.6 mm
+
+Thickness 1.6 mm ±5%
+
+Length: 148.5 mm
 
 ### Environmental
+
 Temperature
+
 Operating: 0°C to +45°C
+
 Storage: -25°C to +60°C
 
 ### Humidity
+
 10% to 90% non-condensing
 
 ###Operating Voltage
+
 +12 VDC
 
 # Clocking
