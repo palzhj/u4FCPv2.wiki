@@ -46,6 +46,10 @@ each feature is provided in Component Descriptions in following sections.
 3. 8x DIP Switches
 4. Fan Header
 5. LEMO input x2
+6. USB-to-UART bridge with type-c USB connector for MMC debugging
+* Power management with PMBus voltage monitoring through TI power controllers 
+and GUI
+* Single 10-bit 0.2 MSPS ADC system monitor (SYSMON) analog-to-digital front end
 
 # Clocking
 
