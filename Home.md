@@ -8,7 +8,7 @@ To provide the generic clock, trigger and control function and fulfill the data 
 
 A block diagram of the u4FCP and uRTM is shown below.
 
-<img src="https://github.com/palzhj/u4FCP/blob/main/readme/figures/block_diagram.PNG" width="600px">
+<img src="https://github.com/palzhj/u4FCP/blob/main/readme/figures/block_diagram.PNG" width="800px">
 
 # Board Features
 
@@ -38,7 +38,7 @@ each feature is provided in Component Descriptions in following sections.
 2. AMC ports (16 GTH transceivers)
 3. RTM ports (20 GTY/GTH transceivers)
 
-<img src="https://github.com/palzhj/u4FCP/blob/main/readme/figures/GT_Quads.PNG width="400px">
+<img src="https://github.com/palzhj/u4FCP/blob/main/readme/figures/GT_Quads.PNG" width="400px">
 
 * Expansion Connectors
 1. FMC-HPC (Partial Population) connector x2(8 GTH/GTY Transceiver, 50 single-ended or 25 differential (17 LA & 8 HB) user defined signals), Vadj can be programmed to support 0.9V~1.8V.
