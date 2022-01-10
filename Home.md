@@ -18,19 +18,19 @@ each feature is provided in Component Descriptions in following sections.
 
 * Kintex UltraScale+ XCKU11P FPGA
 * Memory
-** Two up to 16G-Byte DDR4 SODIMM with 72-bit wide data bus
-** 2K-bit I2C Serial EEPROM with EUI-48™ Identity, providing a unique node Ethernet MAC address for mass-production process
-** 1M-bit I2C Serial EEPROM for MMC
-** 32M-Byte Quad SPI Flash for storing the FPGA ﬁrmware bitstreams
+1. Two up to 16G-Byte DDR4 SODIMM with 72-bit wide data bus
+2. 2K-bit I2C Serial EEPROM with EUI-48™ Identity, providing a unique node Ethernet MAC address for mass-production process
+3. 1M-bit I2C Serial EEPROM for MMC
+4. 32M-Byte Quad SPI Flash for storing the FPGA ﬁrmware bitstreams
 * Configuration
-** JTAG from AMC backboard
-** JTAG header provided for use with Xilinx download cables such as the Platform Cable USB II or Digilent usb cable
+1. JTAG from AMC backboard
+2. JTAG header provided for use with Xilinx download cables such as the Platform Cable USB II or Digilent usb cable
 * Expansion Connectors
-** FMC-HPC (Partial Population) connector x2(8 GTH/GTY Transceiver, 50 single-ended or 25 differential (17 LA & 8 HB) user defined signals), Vadj can be programmed to support 0.9V~1.8V.
-** Control & I/O
-** 8x DIP Switches
-** Fan Header
-** LEMO input x2
+1. FMC-HPC (Partial Population) connector x2(8 GTH/GTY Transceiver, 50 single-ended or 25 differential (17 LA & 8 HB) user defined signals), Vadj can be programmed to support 0.9V~1.8V.
+2. Control & I/O
+3. 8x DIP Switches
+4. Fan Header
+5. LEMO input x2
 
 # Clocking
 
