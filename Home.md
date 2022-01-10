@@ -25,7 +25,7 @@ each feature is provided in Component Descriptions in following sections.
 3. 1M-bit I2C Serial EEPROM for MMC
 4. 256M-bite Quad SPI Flash for storing the FPGA ﬁrmware bitstreams
 * Configuration
-1. JTAG from AMC backboard
+1. JTAG from AMC backplane
 2. JTAG header provided for use with Xilinx download cables such as the Platform Cable USB II or Digilent usb cable
 * Clock sources
 1. AMC backplane redundant clocks
@@ -41,6 +41,8 @@ each feature is provided in Component Descriptions in following sections.
 
 <img src="https://github.com/palzhj/u4FCP/blob/main/readme/figures/GT_Quads.PNG" width="700px">
 
+Note: Other than RTM[19:16](GTY 131), every GT Quad else is in reverse order ([3:0]=>[0:3]).
+
 * Expansion Connectors
 1. FMC-HPC (Partial Population) connector x2(8 GTH/GTY Transceiver, 50 single-ended or 25 differential (17 LA & 8 HB) user defined signals), Vadj can be programmed to support 0.9V~1.8V.
 2. Control & I/O
@@ -52,11 +54,47 @@ each feature is provided in Component Descriptions in following sections.
 and GUI
 * Single 10-bit 0.2 MSPS ADC system monitor (SYSMON) analog-to-digital front end
 
+### uRTM
+* Kintex 7 XC7K325T FPGA
+* Memory
+1. Up to 8G-Byte DDR3L SODIMM with 64-bit wide data bus
+2. 1M-bit I2C Serial EEPROM for MMC
+3. 256M-bite Quad SPI Flash for storing the FPGA ﬁrmware bitstreams
+* Configuration
+1. JTAG from AMC backplane
+2. JTAG header provided for use with Xilinx download cables such as the Platform Cable USB II or Digilent usb cable
+* Clock sources
+1. AMC backplane clocks
+2. FMC input/output clocks
+3. LEMO input clock
+4. Si5332 programmable clock generator
+* 16 GTX transceivers
+1. SAMTEC FireFly transceivers x3 ( 12 GTX transceivers)
+2. RTM ports (4 GTX transceivers)
+
+<img src="https://github.com/palzhj/u4FCP/blob/main/readme/figures/GTX_Quads.PNG" width="700px">
+
+* Expansion Connectors
+1. FMC-HPC (Partial Population) connector x2(8 GTH/GTY Transceiver from/to AMC(u4FCP board), 80 single-ended or 40 differential (34 LA & 6 HB) user defined signals), Vadj can be programmed to support 0.9V~3.3V.
+2. Control & I/O
+3. 8x DIP Switches
+4. Fan Header
+5. LEMO input x2
+* Power management with PMBus voltage monitoring through TI power controllers 
+and GUI
+* Dual 12-bit 1 MSPS ADC system monitor (SYSMON) analog-to-digital front end
+
 ## Board Specifications
 
 ### Dimensions
 
+#### u4FCP
 * Height: 180.6 mm
+* Length: 148.5 mm
+* Thickness 1.6 mm ±5%
+
+#### uRTM
+* Height: 182.5 mm
 * Length: 148.5 mm
 * Thickness 1.6 mm ±5%
 
