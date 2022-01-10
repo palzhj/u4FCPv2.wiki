@@ -2,7 +2,7 @@
 
 # Overview
 
-To provide the generic clock, trigger and control function and fulfill the data transmission performance requirement in high energy physics (HEP) experiments, an u4FCP and uRTM were developed based on the Advanced Mezzanine Card (AMC) and the Micro Rear Transition Module speciﬁcation. Built around the Xilinx Kintex UltraScale Plus FPGA, the u4FCP provides users with a platform with data memory, reference clock and trigger connections that are required in general experiments. In addition, u4FCP and uRTM have access to four on-board  VITA-57.1 FPGA Mezzanine Card (FMC) sockets with a large array of conﬁgurable I/O and high-speed links up to 28 Gbps.
+To provide the generic clock, trigger and control function and fulfill the data transmission performance requirement in high energy physics (HEP) experiments, an u4FCP and uRTM were developed based on the Advanced Mezzanine Card (AMC) and the Micro Rear Transition Module (RTM) speciﬁcation. Built around the Xilinx Kintex UltraScale Plus FPGA, the u4FCP provides users with a platform with data memory, reference clock and trigger connections that are required in general experiments. In addition, u4FCP and uRTM have access to four on-board  VITA-57.1 FPGA Mezzanine Card (FMC) sockets with a large array of conﬁgurable I/O and high-speed links up to 28 Gbps.
 
 # Block Diagram
 
@@ -21,10 +21,22 @@ each feature is provided in Component Descriptions in following sections.
 1. Two up to 16G-Byte DDR4 SODIMM with 72-bit wide data bus
 2. 2K-bit I2C Serial EEPROM with EUI-48™ Identity, providing a unique node Ethernet MAC address for mass-production process
 3. 1M-bit I2C Serial EEPROM for MMC
-4. 32M-Byte Quad SPI Flash for storing the FPGA ﬁrmware bitstreams
+4. 256M-bite Quad SPI Flash for storing the FPGA ﬁrmware bitstreams
 * Configuration
 1. JTAG from AMC backboard
 2. JTAG header provided for use with Xilinx download cables such as the Platform Cable USB II or Digilent usb cable
+* Clock sources
+1. AMC backplane redundant clocks
+2. FMC input/output clocks
+3. LEMO input clock
+4. Si570 I2C programmable LVDS clock generator
+5. Si5345 programmable clock multiplier jitter attenuator
+6. Si5332 programmable clock generator
+* 52 GTY/GTH transceivers (5 GTY Quads and 8 GTH Quads)
+![GT Quads](https://github.com/palzhj/u4FCP/blob/main/readme/figures/GT_Quads.PNG)
+1. FMC HPC connector (8 GTY/GTH transceivers) x2
+2. AMC ports (16 GTH transceivers)
+3. RTM ports (20 GTY/GTH transceivers)
 * Expansion Connectors
 1. FMC-HPC (Partial Population) connector x2(8 GTH/GTY Transceiver, 50 single-ended or 25 differential (17 LA & 8 HB) user defined signals), Vadj can be programmed to support 0.9V~1.8V.
 2. Control & I/O
