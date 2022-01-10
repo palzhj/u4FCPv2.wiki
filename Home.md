@@ -57,9 +57,9 @@ and GUI
 
 Height: 180.6 mm
 
-Thickness 1.6 mm ±5%
-
 Length: 148.5 mm
+
+Thickness 1.6 mm ±5%
 
 ### Environmental
 
