@@ -1,22 +1,15 @@
 # u4FCP - MicroTCA.4 fast control and proccess board
-
 # Introduction
-
 ## Overview
-
 To provide the generic clock, trigger and control function and fulfill the data transmission performance requirement in high energy physics (HEP) experiments, an u4FCP and uRTM were developed based on the Advanced Mezzanine Card (AMC) and the Micro Rear Transition Module (RTM) speciﬁcation. Built around the Xilinx Kintex UltraScale+ FPGA, the u4FCP provides users with a platform with data memory, reference clock and trigger connections that are required in general experiments. In addition, u4FCP and uRTM have access to four on-board  VITA-57.1 FPGA Mezzanine Card (FMC) sockets with a large array of conﬁgurable I/O and high-speed links up to 28 Gbps.
-
 ## Block Diagram
-
 A block diagram of the u4FCP and uRTM is shown below.
 
 <img src="https://github.com/palzhj/u4FCP/blob/main/readme/figures/block_diagram.PNG" width="800px">
 
 ## Board Features
-
 The u4FCP and uRTM features are listed in this section. Detailed information for 
 each feature is provided in Component Descriptions in following sections.
-
 ### u4FCP
 * Kintex UltraScale+ XCKU11P FPGA
 * Memory
@@ -42,7 +35,6 @@ each feature is provided in Component Descriptions in following sections.
 <img src="https://github.com/palzhj/u4FCP/blob/main/readme/figures/GT_Quads.PNG" width="700px">
 
 **IMPORTANT**: Other than RTM[19:16](GTY 131), every GT Quad else is in reverse order for PCIe connection (For instance, [3:0]=>[0:3]).
-
 * Expansion Connectors
 1. FMC-HPC (Partial Population) connector x2(8 GTH/GTY Transceiver, 50 single-ended or 25 differential (17 LA & 8 HB) user defined signals), Vadj can be programmed to support 0.9V~1.8V.
 2. Control & I/O
@@ -53,7 +45,6 @@ each feature is provided in Component Descriptions in following sections.
 * Power management with PMBus voltage monitoring through TI power controllers 
 and GUI
 * Single 10-bit 0.2 MSPS ADC system monitor (SYSMON) analog-to-digital front end
-
 ### uRTM
 * Kintex 7 XC7K325T FPGA
 * Memory
@@ -85,38 +76,27 @@ and GUI
 * Dual 12-bit 1 MSPS ADC system monitor (SYSMON) analog-to-digital front end
 
 ## Board Specifications
-
 ### Dimensions
-
 #### u4FCP
 * Height: 180.6 mm
 * Length: 148.5 mm
 * Thickness 1.6 mm ±5%
-
 #### uRTM
 * Height: 182.5 mm
 * Length: 148.5 mm
 * Thickness 1.6 mm ±5%
-
 ### Environmental
-
 #### Temperature
-
 * Operating: 0°C to +45°C
 * Storage: -25°C to +60°C
-
 #### Humidity
-
 10% to 90% non-condensing
-
 #### Operating Voltage
-
 +12 VDC
 
 # Board Setup and Configuration
 
 ## Board Component Location
-
 Figure below shows the board component locations. Each numbered component 
 shown in the figure is keyed to Table x-x. Table x-x identifies the components, references 
 the respective schematic page numbers, and links to a detailed functional description of the components and board features in the next section.
@@ -124,7 +104,6 @@ the respective schematic page numbers, and links to a detailed functional descri
 <img src="https://github.com/palzhj/u4FCP/blob/main/readme/figures/photo.png" width="700px">
 
 **IMPORTANT**: Figure is for visual reference only and might not reflect the current revision of the board.
-
 **CAUTION!** The u4FCP and uRTM board can be damaged by electrostatic discharge (ESD). Follow standard ESD prevention measures when handling the board.
 
 Table
@@ -138,10 +117,8 @@ Table
 ## Component Descriptions
 
 # Clocking
-
 Based on cross-point switches and programmable clock multipliers, the clock distribution circuit offers a large selection of input clock sources (e.g. the LEMO connectors in the front/rear panel, the AMC clocks, the FMC clocks, or onboard oscillators). This makes the uFC give users the possibility of implementing various high speed serial data protocols for custom applications.
 
 # Power
-
 In bench-top prototyping, a 12V adapter is used as input power, and a switch helps to bypass the AMC initialization in MMC and 3.3V Management Power. 
 
