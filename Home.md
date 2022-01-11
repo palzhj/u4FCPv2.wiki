@@ -63,7 +63,7 @@ and GUI
 1. SAMTEC FireFly transceivers x3 ( 12 GTX transceivers)
 2. RTM ports (4 GTX transceivers)
 
-<img src="https://github.com/palzhj/u4FCP/blob/main/readme/figures/GTX_Quads.PNG"  width="2****00px">
+<img src="https://github.com/palzhj/u4FCP/blob/main/readme/figures/GTX_Quads.PNG"  width="200px">
 
 * Expansion Connectors
 1. FMC-HPC (Partial Population) connector x2(8 GTH/GTY Transceiver from/to AMC(u4FCP board), 80 single-ended or 40 differential (34 LA & 6 HB) user defined signals), Vadj can be programmed to support 0.9V~3.3V.
