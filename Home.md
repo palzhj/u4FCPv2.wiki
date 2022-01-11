@@ -41,7 +41,7 @@ each feature is provided in Component Descriptions in following sections.
 
 <img src="https://github.com/palzhj/u4FCP/blob/main/readme/figures/GT_Quads.PNG" width="700px">
 
-IMPORTANT: Other than RTM[19:16](GTY 131), every GT Quad else is in reverse order for PCIe connection (For instance, [3:0]=>[0:3]).
+**IMPORTANT**: Other than RTM[19:16](GTY 131), every GT Quad else is in reverse order for PCIe connection (For instance, [3:0]=>[0:3]).
 
 * Expansion Connectors
 1. FMC-HPC (Partial Population) connector x2(8 GTH/GTY Transceiver, 50 single-ended or 25 differential (17 LA & 8 HB) user defined signals), Vadj can be programmed to support 0.9V~1.8V.
@@ -72,7 +72,7 @@ and GUI
 1. SAMTEC FireFly transceivers x3 ( 12 GTX transceivers)
 2. RTM ports (4 GTX transceivers)
 
-<img src="https://github.com/palzhj/u4FCP/blob/main/readme/figures/GTX_Quads.PNG">
+<img src="https://github.com/palzhj/u4FCP/blob/main/readme/figures/GTX_Quads.PNG"  width="2****00px">
 
 * Expansion Connectors
 1. FMC-HPC (Partial Population) connector x2(8 GTH/GTY Transceiver from/to AMC(u4FCP board), 80 single-ended or 40 differential (34 LA & 6 HB) user defined signals), Vadj can be programmed to support 0.9V~3.3V.
@@ -123,9 +123,9 @@ the respective schematic page numbers, and links to a detailed functional descri
 
 <img src="https://github.com/palzhj/u4FCP/blob/main/readme/figures/photo.png" width="700px">
 
-IMPORTANT: Figure is for visual reference only and might not reflect the current revision of the board.
+**IMPORTANT**: Figure is for visual reference only and might not reflect the current revision of the board.
 
-CAUTION! The u4FCP and uRTM board can be damaged by electrostatic discharge (ESD). Follow standard ESD prevention measures when handling the board.
+**CAUTION!** The u4FCP and uRTM board can be damaged by electrostatic discharge (ESD). Follow standard ESD prevention measures when handling the board.
 
 Table
 
