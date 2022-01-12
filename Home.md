@@ -104,6 +104,7 @@ the respective schematic page numbers, and links to a detailed functional descri
 <img src="https://github.com/palzhj/u4FCP/blob/main/readme/figures/photo.png" width="700px">
 
 **IMPORTANT**: Figure is for visual reference only and might not reflect the current revision of the board.
+
 **CAUTION!** The u4FCP and uRTM board can be damaged by electrostatic discharge (ESD). Follow standard ESD prevention measures when handling the board.
 
 Table
